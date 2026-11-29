@@ -1,0 +1,45 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9022c403-3915-45c1-b8b0-18236be97d0c
+  bundle: document
+  default_langcode: en
+  depends:
+    e2f206bc-fb1d-48da-8a0f-7d376610f205: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Volunteer guide'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /volunteer-guide
+      langcode: en
+  body:
+    -
+      value: '<p>How to join, what to expect in your first month, and who to ask for help.</p>'
+      format: content_format
+      summary: ''
+  field_committee:
+    -
+      entity: e2f206bc-fb1d-48da-8a0f-7d376610f205
+  field_document_type:
+    -
+      value: guide

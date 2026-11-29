@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: abca6969-65ed-4e6a-ae50-eb2473252439
+  bundle: member
+  default_langcode: en
+  depends:
+    e2f206bc-fb1d-48da-8a0f-7d376610f205: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Nina Petrova'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /nina-petrova
+      langcode: en
+  field_about:
+    -
+      value: '<p>Reads with children on Saturdays at the library.</p>'
+      format: content_format
+  field_committees:
+    -
+      entity: e2f206bc-fb1d-48da-8a0f-7d376610f205
+  field_member_role:
+    -
+      value: member

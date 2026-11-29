@@ -1,0 +1,52 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1f54862e-eb2b-4723-bd34-fa1685b8f9bb
+  bundle: event
+  default_langcode: en
+  depends:
+    bf8cbb97-95a6-474d-afae-eed3237a69f8: node
+    25227845-3aec-4bd4-81b0-8a35589ff4a2: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Annual general meeting'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /annual-general-meeting
+      langcode: en
+  body:
+    -
+      value: '<p>Hear the report of the year, vote on the budget and elect the board.</p>'
+      format: content_format
+      summary: ''
+  field_committee:
+    -
+      entity: bf8cbb97-95a6-474d-afae-eed3237a69f8
+  field_event_date:
+    -
+      value: '2027-03-20T16:00:00'
+  field_focus_areas:
+    -
+      entity: 25227845-3aec-4bd4-81b0-8a35589ff4a2
+  field_location:
+    -
+      value: 'Community hall'

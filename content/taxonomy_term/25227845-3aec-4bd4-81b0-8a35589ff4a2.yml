@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: 25227845-3aec-4bd4-81b0-8a35589ff4a2
+  bundle: focus_area
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: Community
+  weight:
+    -
+      value: 3
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: en
+      alias: null

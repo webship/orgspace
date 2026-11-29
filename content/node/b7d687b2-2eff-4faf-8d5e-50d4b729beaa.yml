@@ -1,0 +1,55 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b7d687b2-2eff-4faf-8d5e-50d4b729beaa
+  bundle: event
+  default_langcode: en
+  depends:
+    6795a42e-c7bb-445e-8739-0440245a4eb3: node
+    cd4c5336-8ccf-43ae-b663-124a8cfaa7b6: taxonomy_term
+    25227845-3aec-4bd4-81b0-8a35589ff4a2: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Summer festival'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /summer-festival
+      langcode: en
+  body:
+    -
+      value: '<p>Music, food and games from around the world, for the whole family.</p>'
+      format: content_format
+      summary: ''
+  field_committee:
+    -
+      entity: 6795a42e-c7bb-445e-8739-0440245a4eb3
+  field_event_date:
+    -
+      value: '2027-07-10T11:00:00'
+  field_focus_areas:
+    -
+      entity: cd4c5336-8ccf-43ae-b663-124a8cfaa7b6
+    -
+      entity: 25227845-3aec-4bd4-81b0-8a35589ff4a2
+  field_location:
+    -
+      value: 'Town square'

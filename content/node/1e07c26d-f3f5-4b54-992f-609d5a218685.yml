@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1e07c26d-f3f5-4b54-992f-609d5a218685
+  bundle: project
+  default_langcode: en
+  depends:
+    e2f206bc-fb1d-48da-8a0f-7d376610f205: node
+    e533a06e-c787-4cdc-8a23-11ad76897718: taxonomy_term
+    2d65e6e7-a50d-47d2-9b00-996d1f31715e: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Reading for all'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /reading-all
+      langcode: en
+  body:
+    -
+      value: '<p>Volunteers read with children at the city library every Saturday morning.</p>'
+      format: content_format
+      summary: ''
+  field_committee:
+    -
+      entity: e2f206bc-fb1d-48da-8a0f-7d376610f205
+  field_end_date:
+    -
+      value: '2027-06-30'
+  field_focus_areas:
+    -
+      entity: e533a06e-c787-4cdc-8a23-11ad76897718
+    -
+      entity: 2d65e6e7-a50d-47d2-9b00-996d1f31715e
+  field_project_status:
+    -
+      value: active
+  field_start_date:
+    -
+      value: '2026-02-01'

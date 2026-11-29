@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: Member
+type: member
+description: 'A member, volunteer or staff member of the organization. The Organization guide knows each of them.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

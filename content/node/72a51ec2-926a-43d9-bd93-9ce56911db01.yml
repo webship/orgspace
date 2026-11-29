@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 72a51ec2-926a-43d9-bd93-9ce56911db01
+  bundle: news
+  default_langcode: en
+  depends:
+    25227845-3aec-4bd4-81b0-8a35589ff4a2: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Welcome to our new website'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /welcome-our-new-website
+      langcode: en
+  body:
+    -
+      value: '<p>Our events, projects and documents are in one place now. Ask the Organization guide anything about us.</p>'
+      format: content_format
+      summary: ''
+  field_focus_areas:
+    -
+      entity: 25227845-3aec-4bd4-81b0-8a35589ff4a2

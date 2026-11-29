@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c6be37c9-d03e-4aad-86e1-77a6d068155c
+  bundle: member
+  default_langcode: en
+  depends:
+    bf8cbb97-95a6-474d-afae-eed3237a69f8: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Grace Okafor'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /grace-okafor
+      langcode: en
+  field_about:
+    -
+      value: '<p>Chairs the board. A teacher who started the reading project.</p>'
+      format: content_format
+  field_committees:
+    -
+      entity: bf8cbb97-95a6-474d-afae-eed3237a69f8
+  field_member_role:
+    -
+      value: chair

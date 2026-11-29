@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e0006f6c-5b83-4e8f-8d0a-0de536864961
+  bundle: project
+  default_langcode: en
+  depends:
+    bf8cbb97-95a6-474d-afae-eed3237a69f8: node
+    c6cedc28-0983-49db-ba71-51f2e6fb62b9: taxonomy_term
+    25227845-3aec-4bd4-81b0-8a35589ff4a2: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Green streets'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /green-streets
+      langcode: en
+  body:
+    -
+      value: '<p>Planting trees and looking after parks together with neighbours.</p>'
+      format: content_format
+      summary: ''
+  field_committee:
+    -
+      entity: bf8cbb97-95a6-474d-afae-eed3237a69f8
+  field_end_date:
+    -
+      value: '2027-10-31'
+  field_focus_areas:
+    -
+      entity: c6cedc28-0983-49db-ba71-51f2e6fb62b9
+    -
+      entity: 25227845-3aec-4bd4-81b0-8a35589ff4a2
+  field_project_status:
+    -
+      value: active
+  field_start_date:
+    -
+      value: '2026-04-01'

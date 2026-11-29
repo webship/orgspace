@@ -1,0 +1,21 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_about
+    - node.type.committee
+  module:
+    - text
+id: node.committee.field_about
+field_name: field_about
+entity_type: node
+bundle: committee
+label: About
+description: 'What the committee does and how to join. The Organization guide reads it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

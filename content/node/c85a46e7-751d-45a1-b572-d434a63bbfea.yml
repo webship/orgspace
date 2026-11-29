@@ -1,0 +1,45 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c85a46e7-751d-45a1-b572-d434a63bbfea
+  bundle: document
+  default_langcode: en
+  depends:
+    bf8cbb97-95a6-474d-afae-eed3237a69f8: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Annual report 2026'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /annual-report-2026
+      langcode: en
+  body:
+    -
+      value: '<p>What we did in 2026: three projects, forty events and more than a hundred volunteers.</p>'
+      format: content_format
+      summary: ''
+  field_committee:
+    -
+      entity: bf8cbb97-95a6-474d-afae-eed3237a69f8
+  field_document_type:
+    -
+      value: report

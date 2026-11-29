@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2b39a36a-cddc-4899-82b0-179dab5a72c8
+  bundle: project
+  default_langcode: en
+  depends:
+    6795a42e-c7bb-445e-8739-0440245a4eb3: node
+    78d6f48e-c5f8-4ab4-a955-6ad33aa82f32: taxonomy_term
+    25227845-3aec-4bd4-81b0-8a35589ff4a2: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Healthy together'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /healthy-together
+      langcode: en
+  body:
+    -
+      value: '<p>Free walking groups and health talks for everyone, whatever their age.</p>'
+      format: content_format
+      summary: ''
+  field_committee:
+    -
+      entity: 6795a42e-c7bb-445e-8739-0440245a4eb3
+  field_end_date:
+    -
+      value: '2027-12-31'
+  field_focus_areas:
+    -
+      entity: 78d6f48e-c5f8-4ab4-a955-6ad33aa82f32
+    -
+      entity: 25227845-3aec-4bd4-81b0-8a35589ff4a2
+  field_project_status:
+    -
+      value: planned
+  field_start_date:
+    -
+      value: '2027-03-01'

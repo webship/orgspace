@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_focus_areas
+    - node.type.news
+    - taxonomy.vocabulary.focus_area
+id: node.news.field_focus_areas
+field_name: field_focus_areas
+entity_type: node
+bundle: news
+label: 'Focus areas'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      focus_area: focus_area
+    sort:
+      field: weight
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

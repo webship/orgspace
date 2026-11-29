@@ -1,0 +1,45 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 52eca9b3-c5ee-4a55-9fc7-0ef622c3ace3
+  bundle: document
+  default_langcode: en
+  depends:
+    bf8cbb97-95a6-474d-afae-eed3237a69f8: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Minutes of the January board meeting'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /minutes-january-board-meeting
+      langcode: en
+  body:
+    -
+      value: '<p>The board approved the budget for 2027 and a second year of Green streets.</p>'
+      format: content_format
+      summary: ''
+  field_committee:
+    -
+      entity: bf8cbb97-95a6-474d-afae-eed3237a69f8
+  field_document_type:
+    -
+      value: minutes

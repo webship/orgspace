@@ -1,0 +1,55 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 74ac3dd6-b2d4-41e4-b781-c7f42f5e517d
+  bundle: event
+  default_langcode: en
+  depends:
+    e2f206bc-fb1d-48da-8a0f-7d376610f205: node
+    e533a06e-c787-4cdc-8a23-11ad76897718: taxonomy_term
+    2d65e6e7-a50d-47d2-9b00-996d1f31715e: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Story time at the library'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /story-time-library
+      langcode: en
+  body:
+    -
+      value: '<p>Stories and crafts for children from four to eight, with our volunteers.</p>'
+      format: content_format
+      summary: ''
+  field_committee:
+    -
+      entity: e2f206bc-fb1d-48da-8a0f-7d376610f205
+  field_event_date:
+    -
+      value: '2027-01-16T09:00:00'
+  field_focus_areas:
+    -
+      entity: e533a06e-c787-4cdc-8a23-11ad76897718
+    -
+      entity: 2d65e6e7-a50d-47d2-9b00-996d1f31715e
+  field_location:
+    -
+      value: 'City library'

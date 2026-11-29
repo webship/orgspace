@@ -1,0 +1,8 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Focus areas'
+vid: focus_area
+description: 'What the organization works on. The Organization guide offers them as topics to talk about.'
+weight: 0
+new_revision: false

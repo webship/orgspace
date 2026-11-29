@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e260dbbd-707f-498f-b4ba-28b9007d10a6
+  bundle: news
+  default_langcode: en
+  depends:
+    c6cedc28-0983-49db-ba71-51f2e6fb62b9: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Green streets plants two hundred trees'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /green-streets-plants-two-hundred-trees
+      langcode: en
+  body:
+    -
+      value: '<p>Neighbours and volunteers planted two hundred trees in three parks this autumn.</p>'
+      format: content_format
+      summary: ''
+  field_focus_areas:
+    -
+      entity: c6cedc28-0983-49db-ba71-51f2e6fb62b9
