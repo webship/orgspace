@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6209e7f3-c251-5e83-8e8d-cc9c38507b26
+  bundle: document
+  default_langcode: en
+  depends:
+    bf8cbb97-95a6-474d-afae-eed3237a69f8: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Minutes of the board, November
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Minutes of the board, November.</p>
+      format: content_format
+  field_document_type:
+    - value: minutes
+  field_committee:
+    - entity: bf8cbb97-95a6-474d-afae-eed3237a69f8

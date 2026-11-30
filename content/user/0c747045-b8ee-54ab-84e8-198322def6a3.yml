@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 0c747045-b8ee-54ab-84e8-198322def6a3
+  default_langcode: en
+default:
+  name:
+    - value: grace.okafor
+  mail:
+    - value: grace.okafor@example.com
+  init:
+    - value: grace.okafor@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: coordinator

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: d0763aab-8d17-568b-ad1f-f2e4062b4e38
+  default_langcode: en
+default:
+  name:
+    - value: erik.larsen
+  mail:
+    - value: erik.larsen@example.com
+  init:
+    - value: erik.larsen@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: member

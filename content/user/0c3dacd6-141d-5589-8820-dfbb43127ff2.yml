@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 0c3dacd6-141d-5589-8820-dfbb43127ff2
+  default_langcode: en
+default:
+  name:
+    - value: ben.cohen
+  mail:
+    - value: ben.cohen@example.com
+  init:
+    - value: ben.cohen@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: member

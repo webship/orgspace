@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 0fc4fa75-0cd5-5c7e-ab7f-30a39cac3f7e
+  default_langcode: en
+default:
+  name:
+    - value: george.miller
+  mail:
+    - value: george.miller@example.com
+  init:
+    - value: george.miller@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: coordinator

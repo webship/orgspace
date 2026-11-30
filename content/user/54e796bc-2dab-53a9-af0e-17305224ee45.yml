@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 54e796bc-2dab-53a9-af0e-17305224ee45
+  default_langcode: en
+default:
+  name:
+    - value: hiro.sato
+  mail:
+    - value: hiro.sato@example.com
+  init:
+    - value: hiro.sato@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: member

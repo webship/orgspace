@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e44656f2-b3a1-5f1c-b989-356083b8b23f
+  bundle: member
+  default_langcode: en
+  depends:
+    e2f206bc-fb1d-48da-8a0f-7d376610f205: node
+    95223450-7292-5597-a026-5e39f3dc7052: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Amal Haddad
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_member_role:
+    - value: volunteer
+  field_committees:
+    - entity: e2f206bc-fb1d-48da-8a0f-7d376610f205
+  field_account:
+    - entity: 95223450-7292-5597-a026-5e39f3dc7052
+  field_about:
+    - value: <p>Volunteer of the organization.</p>
+      format: content_format

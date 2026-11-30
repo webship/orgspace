@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: dd03e0af-8a13-511f-b951-cce9be7b4d8c
+  bundle: member
+  default_langcode: en
+  depends:
+    6795a42e-c7bb-445e-8739-0440245a4eb3: node
+    27ada9e3-efd1-53c8-863f-08e0ac4249c0: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Zara Ali
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_member_role:
+    - value: volunteer
+  field_committees:
+    - entity: 6795a42e-c7bb-445e-8739-0440245a4eb3
+  field_account:
+    - entity: 27ada9e3-efd1-53c8-863f-08e0ac4249c0
+  field_about:
+    - value: <p>Volunteer of the organization.</p>
+      format: content_format

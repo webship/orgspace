@@ -1,0 +1,35 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a0e3cb3c-bc1f-5570-be52-4cc6618577b3
+  bundle: event
+  default_langcode: en
+  depends:
+    bf8cbb97-95a6-474d-afae-eed3237a69f8: node
+    c6cedc28-0983-49db-ba71-51f2e6fb62b9: taxonomy_term
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Spring clean-up day
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: '<p>Spring clean-up day: come and take part.</p>'
+      format: content_format
+  field_event_date:
+    - value: '2027-03-21T09:00:00'
+  field_location:
+    - value: City park
+  field_committee:
+    - entity: bf8cbb97-95a6-474d-afae-eed3237a69f8
+  field_focus_areas:
+    - entity: c6cedc28-0983-49db-ba71-51f2e6fb62b9

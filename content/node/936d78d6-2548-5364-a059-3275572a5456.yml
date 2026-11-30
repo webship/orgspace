@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 936d78d6-2548-5364-a059-3275572a5456
+  bundle: member
+  default_langcode: en
+  depends:
+    8ebfea03-39ec-5ce3-be78-ba57a4d0a5ed: node
+    4bca78f8-a7d2-5ecb-962c-9df767a1b2c2: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Fatima Noor
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_member_role:
+    - value: member
+  field_committees:
+    - entity: 8ebfea03-39ec-5ce3-be78-ba57a4d0a5ed
+  field_account:
+    - entity: 4bca78f8-a7d2-5ecb-962c-9df767a1b2c2
+  field_about:
+    - value: <p>Member of the organization.</p>
+      format: content_format

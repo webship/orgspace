@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: a3bde3f6-7c75-52a9-b58d-f42797aec8ee
+  default_langcode: en
+default:
+  name:
+    - value: isabel.costa
+  mail:
+    - value: isabel.costa@example.com
+  init:
+    - value: isabel.costa@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: coordinator

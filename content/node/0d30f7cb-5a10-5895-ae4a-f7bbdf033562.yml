@@ -1,0 +1,35 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0d30f7cb-5a10-5895-ae4a-f7bbdf033562
+  bundle: event
+  default_langcode: en
+  depends:
+    6795a42e-c7bb-445e-8739-0440245a4eb3: node
+    2d65e6e7-a50d-47d2-9b00-996d1f31715e: taxonomy_term
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Youth football tournament
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: '<p>Youth football tournament: come and take part.</p>'
+      format: content_format
+  field_event_date:
+    - value: '2027-04-10T14:00:00'
+  field_location:
+    - value: Sports ground
+  field_committee:
+    - entity: 6795a42e-c7bb-445e-8739-0440245a4eb3
+  field_focus_areas:
+    - entity: 2d65e6e7-a50d-47d2-9b00-996d1f31715e

@@ -6,39 +6,31 @@ _meta:
   default_langcode: en
   depends:
     e2f206bc-fb1d-48da-8a0f-7d376610f205: node
+    45104e72-ef4b-56b6-b5f7-d7b6d020e969: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Nina Petrova'
+    - value: Nina Petrova
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /nina-petrova
+    - alias: /nina-petrova
       langcode: en
   field_about:
-    -
-      value: '<p>Reads with children on Saturdays at the library.</p>'
+    - value: <p>Reads with children on Saturdays at the library.</p>
       format: content_format
   field_committees:
-    -
-      entity: e2f206bc-fb1d-48da-8a0f-7d376610f205
+    - entity: e2f206bc-fb1d-48da-8a0f-7d376610f205
   field_member_role:
-    -
-      value: member
+    - value: member
+  field_account:
+    - entity: 45104e72-ef4b-56b6-b5f7-d7b6d020e969

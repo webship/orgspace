@@ -1,0 +1,35 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8c76b853-3891-52a8-ac3f-6827eb78c100
+  bundle: project
+  default_langcode: en
+  depends:
+    bf8cbb97-95a6-474d-afae-eed3237a69f8: node
+    c6cedc28-0983-49db-ba71-51f2e6fb62b9: taxonomy_term
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Green rooftops
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Green rooftops.</p>
+      format: content_format
+  field_project_status:
+    - value: planned
+  field_committee:
+    - entity: bf8cbb97-95a6-474d-afae-eed3237a69f8
+  field_focus_areas:
+    - entity: c6cedc28-0983-49db-ba71-51f2e6fb62b9
+  field_start_date:
+    - value: '2027-01-01'

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 95223450-7292-5597-a026-5e39f3dc7052
+  default_langcode: en
+default:
+  name:
+    - value: amal.haddad
+  mail:
+    - value: amal.haddad@example.com
+  init:
+    - value: amal.haddad@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: member

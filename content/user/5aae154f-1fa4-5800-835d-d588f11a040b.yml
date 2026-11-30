@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 5aae154f-1fa4-5800-835d-d588f11a040b
+  default_langcode: en
+default:
+  name:
+    - value: thomas.muller
+  mail:
+    - value: thomas.muller@example.com
+  init:
+    - value: thomas.muller@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: coordinator

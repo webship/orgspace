@@ -6,39 +6,31 @@ _meta:
   default_langcode: en
   depends:
     bf8cbb97-95a6-474d-afae-eed3237a69f8: node
+    0c747045-b8ee-54ab-84e8-198322def6a3: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Grace Okafor'
+    - value: Grace Okafor
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /grace-okafor
+    - alias: /grace-okafor
       langcode: en
   field_about:
-    -
-      value: '<p>Chairs the board. A teacher who started the reading project.</p>'
+    - value: <p>Chairs the board. A teacher who started the reading project.</p>
       format: content_format
   field_committees:
-    -
-      entity: bf8cbb97-95a6-474d-afae-eed3237a69f8
+    - entity: bf8cbb97-95a6-474d-afae-eed3237a69f8
   field_member_role:
-    -
-      value: chair
+    - value: chair
+  field_account:
+    - entity: 0c747045-b8ee-54ab-84e8-198322def6a3

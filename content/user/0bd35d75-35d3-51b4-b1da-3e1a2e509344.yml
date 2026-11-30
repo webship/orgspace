@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 0bd35d75-35d3-51b4-b1da-3e1a2e509344
+  default_langcode: en
+default:
+  name:
+    - value: diego.ramos
+  mail:
+    - value: diego.ramos@example.com
+  init:
+    - value: diego.ramos@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: member

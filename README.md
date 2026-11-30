@@ -68,6 +68,16 @@ at *Structure » Avatars*). It explains how things work, points people to the ri
 - It keeps short notes about the people it knows; they wait for review at
   *Content » Avatar memories* before it uses them, and they expire.
 
+## Demo content
+
+The template comes with a small organization to try it with: five committees, members, volunteers and staff, events, projects, documents and news.
+
+Test users, with no password: log in as one with `drush uli NAME`, or set a
+password first. Delete them, or block them, before the site goes live.
+
+- Members: `amal.haddad`, `ben.cohen`, `diego.ramos`, `erik.larsen`, `fatima.noor`, `hiro.sato`, `nina.petrova`, `zara.ali`
+- Coordinators: `george.miller`, `grace.okafor`, `isabel.costa`, `salma.yusuf`, `thomas.muller`
+
 ## AI providers
 
 The guide's chat needs one chat provider of Drupal AI. The template brings

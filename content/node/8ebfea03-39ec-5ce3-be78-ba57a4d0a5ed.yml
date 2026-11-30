@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8ebfea03-39ec-5ce3-be78-ba57a4d0a5ed
+  bundle: committee
+  default_langcode: en
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Volunteers committee
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_about:
+    - value: <p>Welcomes and trains our volunteers.</p>
+      format: content_format

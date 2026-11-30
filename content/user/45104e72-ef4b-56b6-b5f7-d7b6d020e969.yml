@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 45104e72-ef4b-56b6-b5f7-d7b6d020e969
+  default_langcode: en
+default:
+  name:
+    - value: nina.petrova
+  mail:
+    - value: nina.petrova@example.com
+  init:
+    - value: nina.petrova@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: member

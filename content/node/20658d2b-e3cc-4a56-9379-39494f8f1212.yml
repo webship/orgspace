@@ -6,39 +6,31 @@ _meta:
   default_langcode: en
   depends:
     6795a42e-c7bb-445e-8739-0440245a4eb3: node
+    54e796bc-2dab-53a9-af0e-17305224ee45: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Hiro Sato'
+    - value: Hiro Sato
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /hiro-sato
+    - alias: /hiro-sato
       langcode: en
   field_about:
-    -
-      value: '<p>Volunteers at every event and takes the photos.</p>'
+    - value: <p>Volunteers at every event and takes the photos.</p>
       format: content_format
   field_committees:
-    -
-      entity: 6795a42e-c7bb-445e-8739-0440245a4eb3
+    - entity: 6795a42e-c7bb-445e-8739-0440245a4eb3
   field_member_role:
-    -
-      value: volunteer
+    - value: volunteer
+  field_account:
+    - entity: 54e796bc-2dab-53a9-af0e-17305224ee45

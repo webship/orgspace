@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 6d2deb51-80af-5662-b6f4-3201b0ee8045
+  default_langcode: en
+default:
+  name:
+    - value: salma.yusuf
+  mail:
+    - value: salma.yusuf@example.com
+  init:
+    - value: salma.yusuf@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: coordinator

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 27ada9e3-efd1-53c8-863f-08e0ac4249c0
+  default_langcode: en
+default:
+  name:
+    - value: zara.ali
+  mail:
+    - value: zara.ali@example.com
+  init:
+    - value: zara.ali@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: member

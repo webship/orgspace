@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 43c2f00b-811e-512c-9957-8b374491e4c0
+  bundle: member
+  default_langcode: en
+  depends:
+    bf8cbb97-95a6-474d-afae-eed3237a69f8: node
+    d0763aab-8d17-568b-ad1f-f2e4062b4e38: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Erik Larsen
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_member_role:
+    - value: member
+  field_committees:
+    - entity: bf8cbb97-95a6-474d-afae-eed3237a69f8
+  field_account:
+    - entity: d0763aab-8d17-568b-ad1f-f2e4062b4e38
+  field_about:
+    - value: <p>Member of the organization.</p>
+      format: content_format
